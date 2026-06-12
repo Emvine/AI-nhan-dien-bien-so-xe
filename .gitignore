@@ -1,0 +1,16 @@
+.venv/
+.idea/
+__pycache__/
+
+runs/
+
+*.pyc
+
+*.pt
+
+*.mp4
+
+*.jpg
+*.png
+
+bai_xe.db
